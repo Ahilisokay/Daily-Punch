@@ -1,0 +1,6 @@
+# Keep text files normalized to LF in the repository and in every checkout.
+* text=auto eol=lf
+
+# Windows batch scripts are the one exception: cmd.exe handles CRLF most reliably.
+*.bat text eol=crlf
+*.cmd text eol=crlf
